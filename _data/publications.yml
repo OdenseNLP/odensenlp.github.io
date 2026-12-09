@@ -6,7 +6,7 @@
   note: "arXiv"
   tags:
     - Interpretability
-    - AI Safety
+    - Safety & Alignment
 
 - year: 2026
   authors: "Hansen, Lucas Bergholdt; Torrielli, Federico; Tonini, Filippo; Galke Poech, Lukas"
@@ -16,7 +16,7 @@
   note: "AITJ"
   tags:
     - Agents
-    - AI Safety
+    - Safety & Alignment
 
 - year: 2026
   authors: "Galke Poech, Lukas"
@@ -26,7 +26,7 @@
   note: "AITJ"
   tags:
     - Interpretability
-    - AI Safety
+    - Safety & Alignment
     - Agents
 
 - year: 2026
@@ -36,8 +36,8 @@
   link: "https://ojs.aaai.org/index.php/AIES/article/view/43319"
   note: "AAAI"
   tags:
-    - Synthetic Data
-    - Evaluation
+    - Data & Privacy
+    - Evaluation & Benchmarks
 
 - year: 2026
   authors: "Diera, Andor; Galke Poech, Lukas; Tichy, Matthias"
@@ -46,8 +46,8 @@
   link: "https://arxiv.org/abs/2609.22988"
   note: "arXiv"
   tags:
-    - Code
-    - Multilingual NLP
+    - Reasoning & Code
+    - Multilingual & Danish NLP
 
 - year: 2026
   authors: "Scherp, Ansgar; Diera, Andor; Karl, Fabian; Lin, Bao Xin; Khera, Bhakti; Meuser, Tim; Singhal, Tushar; Galke Poech, Lukas"
@@ -56,8 +56,8 @@
   link: "https://doi.org/10.1109/TKDE.2026.3735248"
   note: "IEEE"
   tags:
-    - Text Classification
-    - Evaluation
+    - Applied NLP
+    - Evaluation & Benchmarks
 
 - year: 2026
   authors: "Blasi Núñez, Andrea; Galke Poech, Lukas; Schneider-Kamp, Peter"
@@ -66,8 +66,7 @@
   link: "https://doi.org/10.1007/978-3-032-38410-2_10"
   note: "Springer"
   tags:
-    - Continual Learning
-    - Efficient NLP
+    - Training & Adaptation
 
 - year: 2026
   authors: "Šléher, Richard; Brach, William; Košťál, Kristián; Galke Poech, Lukas"
@@ -76,9 +75,9 @@
   link: "https://arxiv.org/abs/2607.24801"
   note: "arXiv"
   tags:
-    - AI Safety
-    - Evaluation
-    - Efficient NLP
+    - Safety & Alignment
+    - Evaluation & Benchmarks
+    - Efficient ML
 
 - year: 2026
   authors: "Sønderbek, Knud Rasmus; Namazifard, Danial; Galke Poech, Lukas"
@@ -96,8 +95,8 @@
   link: "https://arxiv.org/abs/2611.27301"
   note: "arXiv"
   tags:
-    - Evaluation
-    - Data
+    - Evaluation & Benchmarks
+    - Applied NLP
 
 - year: 2026
   authors: "Pirchert, Annemette Brok; Nielsen, Jacob; From, Mogens Henrik; Poech, Lukas Galke; Schneider-Kamp, Peter"
@@ -106,8 +105,7 @@
   link: "https://arxiv.org/abs/2602.08818"
   note: "arXiv"
   tags:
-    - Efficient NLP
-    - Federated Learning
+    - Efficient ML
 
 - year: 2026
   authors: "Beltoft, Stine Lyngso; Brach, William; Torrielli, Federico; Nielsen, Jacob; Pirchert, Annemette Brok; Tonini, Filippo; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -116,8 +114,9 @@
   link: "https://ojs.aaai.org/index.php/AIES/article/view/43266"
   note: "AAAI"
   tags:
-    - AI Safety
     - Agents
+    - Safety & Alignment
+    - Language & Cognition
 
 - year: 2026
   authors: "Torrielli, Federico; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -127,7 +126,7 @@
   note: "arXiv"
   tags:
     - Interpretability
-    - AI Safety
+    - Safety & Alignment
 
 - year: 2026
   authors: "Brach, William; Torrielli, Federico; Beltoft, Stine Lyngso; Pirchert, Annemette Brok; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -136,8 +135,8 @@
   link: "https://arxiv.org/abs/2605.07462"
   note: "arXiv"
   tags:
-    - AI Safety
     - Agents
+    - Safety & Alignment
 
 - year: 2026
   authors: "Barmina, Gianluca; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -146,9 +145,9 @@
   link: "https://arxiv.org/abs/2606.06286"
   note: "arXiv"
   tags:
-    - AI Safety
-    - Memorization
-    - Evaluation
+    - Safety & Alignment
+    - Data & Privacy
+    - Evaluation & Benchmarks
 
 - year: 2026
   authors: "Beltoft, Stine Lyngsø; Nielsen, Jacob; Askegaard, Søren; Schneider-Kamp, Anna"
@@ -157,8 +156,7 @@
   link: "https://journals.sagepub.com/doi/full/10.1177/16094069261417903"
   note: "SAGE"
   tags:
-    - Qualitative AI
-    - Multimodal NLP
+    - Applied NLP
 
 - year: 2026
   authors: "Brach, William; Bedej, Tomas; Nielsen, Jacob; Pichna, Jacob; Bedej, Juraj; Saarensilta, Eemeli; Dupouy, Julie; Barmina, Gianluca; Blasi Núñez, Andrea; Schneider-Kamp, Peter; Košťál, Kristian; Ries, Michal; Galke Poech, Lukas"
@@ -167,8 +165,8 @@
   link: "https://aclanthology.org/2026.lrec-1.33/"
   note: "ACL Anthology"
   tags:
-    - Evaluation
-    - Reasoning
+    - Evaluation & Benchmarks
+    - Reasoning & Code
 
 - year: 2026
   authors: "Schneider-Kamp, Peter; Nielsen, Jacob; Barmina, Gianluca; Namazifard, Danial; Pirchert, Annemette Brok; Enevoldsen, Kenneth; Galke Poech, Lukas"
@@ -177,9 +175,9 @@
   link: "https://arxiv.org/abs/2608.13517"
   note: "arXiv"
   tags:
-    - Danish NLP
-    - Efficient NLP
-    - Reasoning
+    - Multilingual & Danish NLP
+    - Efficient ML
+    - Reasoning & Code
 
 - year: 2026
   authors: "Enevoldsen, Kenneth; Jensen, Kristian Nørgaard; Kostkan, Jan; Szabó, Balázs; Kardos, Márton; Vad, Kirsten; Heinsen, Johan; Blasi Núñez, Andrea; Barmina, Gianluca; Nielsen, Jacob; Larsen, Rasmus; van der Goot, Rob; Vahlstrup, Peter; Dalum, Per Møldrup; Elliott, Desmond; Galke Poech, Lukas; Schneider-Kamp, Peter; Nielbo, Kristoffer"
@@ -188,8 +186,8 @@
   link: "https://aclanthology.org/2026.lrec-1.301/"
   note: "ACL Anthology"
   tags:
-    - Danish NLP
-    - Data
+    - Multilingual & Danish NLP
+    - Data & Privacy
 
 - year: 2026
   authors: "Tonini, Filippo; Torrielli, Federico; Lautrup, Anton Danholt; Schneider-Kamp, Peter; Çelikok, Mustafa Mert; Galke Poech, Lukas"
@@ -198,9 +196,9 @@
   link: "https://aitj.org/index.php/journal/article/view/15"
   note: "AITJ"
   tags:
-    - AI Safety
     - Agents
-    - Evaluation
+    - Safety & Alignment
+    - Evaluation & Benchmarks
 
 - year: 2025
   authors: "Barmina, Gianluca; Norman, Nathalie Carmen Hau; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -209,8 +207,8 @@
   link: "https://arxiv.org/abs/2512.04799"
   note: "arXiv"
   tags:
-    - Danish NLP
-    - Evaluation
+    - Multilingual & Danish NLP
+    - Evaluation & Benchmarks
 
 - year: 2025
   authors: "Šléher, Richard; Brach, William; Sloboda, Tibor; Košťál, Kristián; Galke, Lukas"
@@ -219,8 +217,8 @@
   link: "https://arxiv.org/abs/2505.14524"
   note: "arXiv"
   tags:
-    - AI Safety
-    - Evaluation
+    - Safety & Alignment
+    - Evaluation & Benchmarks
 
 - year: 2025
   authors: "Tonini, Filippo; Galke, Lukas"
@@ -238,8 +236,8 @@
   link: "https://aclanthology.org/2025.findings-acl.694/"
   note: "ACL Anthology"
   tags:
-    - Efficient NLP
-    - Quantization
+    - Efficient ML
+    - Training & Adaptation
 
 - year: 2025
   authors: "Mellgren, Niklas; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -248,8 +246,8 @@
   link: "https://aclanthology.org/2026.findings-acl.1644/"
   note: "ACL Anthology"
   tags:
-    - Tool Use
-    - Reasoning
+    - Reasoning & Code
+    - Training & Adaptation
 
 - year: 2025
   authors: "From, Mogens Henrik; Nielsen, Jacob; Poech, Lukas Galke; Schneider-Kamp, Peter"
@@ -258,8 +256,7 @@
   link: "https://ojs.aaai.org/index.php/AAAI/article/view/39256"
   note: "AAAI"
   tags:
-    - Efficient NLP
-    - Distributed Training
+    - Efficient ML
 
 - year: 2025
   authors: "Namazifard, Danial; Poech, Lukas Galke"
@@ -269,7 +266,7 @@
   note: "ACL Anthology"
   tags:
     - Interpretability
-    - Multilingual NLP
+    - Multilingual & Danish NLP
 
 - year: 2025
   authors: "Brach, William; Kostal, Kristian; Poech, Lukas Galke"
@@ -278,7 +275,7 @@
   link: "https://arxiv.org/abs/2511.15719"
   note: "arXiv"
   tags:
-    - Summarization
+    - Applied NLP
 
 - year: 2025
   authors: "Beltoft, Stine; Galke, Lukas"
@@ -287,7 +284,8 @@
   link: "https://arxiv.org/abs/2511.09325"
   note: "arXiv"
   tags:
-    - AI Safety
+    - Safety & Alignment
+    - Applied NLP
 
 - year: 2025
   authors: "Blasi Nunez, Andrea; Galke, Lukas Paul Achatius; Schneider-Kamp, Peter"
@@ -296,8 +294,8 @@
   link: "https://aclanthology.org/2025.ranlp-1.21/"
   note: "ACL Anthology"
   tags:
-    - Data
-    - Multimodal NLP
+    - Data & Privacy
+    - Efficient ML
 
 - year: 2026
   authors: "Nielsen, Jacob; Beltoft, Stine L.; Schneider-Kamp, Peter; Poech, Lukas Galke"
@@ -306,8 +304,8 @@
   link: "https://arxiv.org/pdf/2601.19930"
   note: "arXiv"
   tags:
-    - Danish NLP
-    - Evaluation
+    - Multilingual & Danish NLP
+    - Evaluation & Benchmarks
 
 - year: 2026
   authors: "Barmina, Gianluca; Torrielli, Federico; Harms, Sven; Nielsen, Jacob; Mächtle, Felix; Beltoft, Stine Lyngsø; Schneider-Kamp, Peter; Eisenbarth, Thomas; Poech, Lukas Galke; Lauscher, Anne"
@@ -316,8 +314,8 @@
   link: "https://arxiv.org/abs/2606.09697"
   note: "arXiv"
   tags:
-    - AI Safety
-    - Post-training
+    - Safety & Alignment
+    - Training & Adaptation
 
 - year: 2026
   authors: "Barmina, Gianluca; Pirchert, Annemette Broch; Blasi Núñez, Andrea; Poech, Lukas Galke; Schneider-Kamp, Peter"
@@ -326,8 +324,7 @@
   link: "https://arxiv.org/abs/2606.09707"
   note: "arXiv"
   tags:
-    - Model Editing
-    - Research Tools
+    - Training & Adaptation
 
 - year: 2026
   authors: "Lautrup, Anton Danholt; Rajabinasab, Muhammad; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
@@ -336,8 +333,7 @@
   link: "https://openreview.net/forum?id=LSzXkAWBKI"
   note: "TMLR"
   tags:
-    - Synthetic Data
-    - Privacy
+    - Data & Privacy
 
 - year: 2025
   authors: "Lautrup, Anton Danholt"
@@ -346,8 +342,8 @@
   link: "https://portal.findresearcher.sdu.dk/en/publications/generation-and-evaluation-of-realistic-tabular-synthetic-data/"
   note: "SDU Research Portal"
   tags:
-    - Synthetic Data
-    - Evaluation
+    - Data & Privacy
+    - Evaluation & Benchmarks
 
 - year: 2025
   authors: "Lautrup, Anton D.; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
@@ -356,9 +352,8 @@
   link: "https://link.springer.com/article/10.1007/s10618-024-01081-4"
   note: "Springer"
   tags:
-    - Synthetic Data
-    - Evaluation
-    - Privacy
+    - Data & Privacy
+    - Evaluation & Benchmarks
 
 - year: 2024
   authors: "Galke, Lukas; Raviv, Limor"
@@ -367,8 +362,8 @@
   link: "https://arxiv.org/abs/2403.14427"
   note: "arXiv"
   tags:
+    - Language & Cognition
     - Agents
-    - Language Learning
 
 - year: 2024
   authors: "Galke, Lukas; Ram, Yoav; Raviv, Limor"
@@ -377,8 +372,7 @@
   link: "https://arxiv.org/abs/2302.12239"
   note: "arXiv"
   tags:
-    - Language Learning
-    - Evaluation
+    - Language & Cognition
 
 - year: 2024
   authors: "Nielsen, Jacob; Schneider-Kamp, Peter"
@@ -387,8 +381,7 @@
   link: "https://link.springer.com/chapter/10.1007/978-3-031-66705-3_20"
   note: "Springer"
   tags:
-    - Efficient NLP
-    - Quantization
+    - Efficient ML
 
 - year: 2024
   authors: "Nielsen, Jacob; Poech, Lukas Galke; Schneider-Kamp, Peter"
@@ -397,5 +390,4 @@
   link: "https://arxiv.org/abs/2411.05882"
   note: "arXiv"
   tags:
-    - Efficient NLP
-    - Quantization
+    - Efficient ML

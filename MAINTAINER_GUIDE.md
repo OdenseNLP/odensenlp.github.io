@@ -109,7 +109,19 @@ Edit `_data/publications.yml` and append an entry:
     - Topic B
 ```
 
-Publications are listed automatically on `/publications/`. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Reuse existing tag names when possible to avoid near-duplicate filters.
+Publications are listed automatically on `/publications/`. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Use one to three tags from the shared set below, and add a new tag only for an area that none of them covers:
+
+- Agents
+- Applied NLP
+- Data & Privacy
+- Efficient ML
+- Evaluation & Benchmarks
+- Interpretability
+- Language & Cognition
+- Multilingual & Danish NLP
+- Reasoning & Code
+- Safety & Alignment
+- Training & Adaptation
 
 ## 5. Add a model
 
