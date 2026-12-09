@@ -1,9 +1,31 @@
+- name: DFM Mimir v1.8
+  type: Model
+  languages: Danish and English
+  dfm: true
+  primary: "Danish and English · 1.8B parameters"
+  secondary: "Apache 2.0"
+  status: "DFM release"
+  description: "The latest DFM Mimir release on the HRM-Text architecture: an XL continuation checkpoint trained on the DFM15 mixture, which combines public sources with agreement-backed Danish material from DBC and Lex.dk, with EuroEval zero- and few-shot results published alongside the weights."
+  link: "https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.8"
+  link_label: "View model"
+
+- name: DFM Mimir v1.5
+  type: Model
+  languages: Danish and English
+  dfm: true
+  primary: "Danish and English · 1.8B parameters"
+  secondary: "Apache 2.0"
+  status: "DFM release"
+  description: "An updated release of DFM Mimir: an instruction-tuned Danish-English model on the HRM-Text architecture, continued from the v1 checkpoint with further training on Danish and English instruction, mathematics, program-reasoning, and tool-use data, and released under the Apache 2.0 license."
+  link: "https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.5"
+  link_label: "View model"
+
 - name: DFM Mimir
   type: Model
   languages: Danish and English
   dfm: true
   primary: "Danish and English · 1.8B parameters"
-  secondary: "Mimir Research License v1.0"
+  secondary: "Apache 2.0"
   status: "DFM release"
   description: "An instruction-tuned Danish-English foundation model based on HRM-Text, trained exclusively on permissible post-training data and designed for strong Danish, English, mathematics, code, and reasoning performance at compact scale."
   link: "https://huggingface.co/danish-foundation-models/DFM-Mimir"
