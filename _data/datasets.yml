@@ -15,3 +15,12 @@
   link: "https://huggingface.co/datasets/danish-foundation-models/danish-dynaword"
   link_label: "View dataset"
   status: "Active"
+
+- name: 50 First Facts
+  type: "Benchmark dataset"
+  languages: "30 European languages, with English parallel versions"
+  license: "Custom research-only license (gated access)"
+  description: "A multilingual benchmark of basic national knowledge for 30 European countries. Each country has 500 questions that an ordinary adult native would be expected to answer, in the country's own language(s) and in English, with accepted answers, source URLs, and difficulty labels. 33,000 questions in total, released as an evaluation-only test split."
+  link: "https://huggingface.co/datasets/henrikhoffmanndk/50-first-facts"
+  link_label: "View dataset"
+  status: "Active"
