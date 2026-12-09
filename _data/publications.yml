@@ -1,4 +1,105 @@
 - year: 2026
+  authors: "Blasi Núñez, Andrea; Barmina, Gianluca; Torrielli, Federico; Savarimuthu, Thiusius Rajeeth; Schneider-Kamp, Peter; Galke Poech, Lukas"
+  title: "Verbalizing Activation Differences with Natural Language Autoencoders"
+  venue: "arXiv preprint"
+  link: "https://arxiv.org/abs/2610.30934"
+  note: "arXiv"
+  tags:
+    - Interpretability
+    - AI Safety
+
+- year: 2026
+  authors: "Hansen, Lucas Bergholdt; Torrielli, Federico; Tonini, Filippo; Galke Poech, Lukas"
+  title: "The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure"
+  venue: "AI Transparency Journal, Vol. 1, No. 1"
+  link: "https://aitj.org/index.php/journal/article/view/16"
+  note: "AITJ"
+  tags:
+    - Agents
+    - AI Safety
+
+- year: 2026
+  authors: "Galke Poech, Lukas"
+  title: "Position: Machine Ecology and Interpretability-Informed Control"
+  venue: "AI Transparency Journal, Vol. 1, No. 1"
+  link: "https://aitj.org/index.php/journal/article/view/22"
+  note: "AITJ"
+  tags:
+    - Interpretability
+    - AI Safety
+    - Agents
+
+- year: 2026
+  authors: "Stevenson, William Martin; Gerdes, Anne; Galke Poech, Lukas; Lautrup, Anton Danholt"
+  title: "Curating the Collapse: How Sample-Level Auditing Accelerates Model Collapse in Synthesis of Tabular Data"
+  venue: "AIES 2026"
+  link: "https://ojs.aaai.org/index.php/AIES/article/view/43319"
+  note: "AAAI"
+  tags:
+    - Synthetic Data
+    - Evaluation
+
+- year: 2026
+  authors: "Diera, Andor; Galke Poech, Lukas; Tichy, Matthias"
+  title: "Rethinking Pivot Programming Languages in Code Language Models"
+  venue: "EMNLP 2026"
+  link: "https://arxiv.org/abs/2609.22988"
+  note: "arXiv"
+  tags:
+    - Code
+    - Multilingual NLP
+
+- year: 2026
+  authors: "Scherp, Ansgar; Diera, Andor; Karl, Fabian; Lin, Bao Xin; Khera, Bhakti; Meuser, Tim; Singhal, Tushar; Galke Poech, Lukas"
+  title: "Are We Really Making Much Progress in Text Classification? A Comparative Review"
+  venue: "IEEE Transactions on Knowledge and Data Engineering"
+  link: "https://doi.org/10.1109/TKDE.2026.3735248"
+  note: "IEEE"
+  tags:
+    - Text Classification
+    - Evaluation
+
+- year: 2026
+  authors: "Blasi Núñez, Andrea; Galke Poech, Lukas; Schneider-Kamp, Peter"
+  title: "Teaching Old Dogs New Tricks: Teacher Signal vs. Experience Replay in Continual Pre-training for Language Model Adaptation"
+  venue: "ICANN 2026"
+  link: "https://doi.org/10.1007/978-3-032-38410-2_10"
+  note: "Springer"
+  tags:
+    - Continual Learning
+    - Efficient NLP
+
+- year: 2026
+  authors: "Šléher, Richard; Brach, William; Košťál, Kristián; Galke Poech, Lukas"
+  title: "Influence of Prompt Engineering on Small Language Models for Guarded Query Routing"
+  venue: "SCAI 2026"
+  link: "https://arxiv.org/abs/2607.24801"
+  note: "arXiv"
+  tags:
+    - AI Safety
+    - Evaluation
+    - Efficient NLP
+
+- year: 2026
+  authors: "Sønderbek, Knud Rasmus; Namazifard, Danial; Galke Poech, Lukas"
+  title: "Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition"
+  venue: "EACL 2027"
+  link: "https://arxiv.org/abs/2612.00458"
+  note: "arXiv"
+  tags:
+    - Interpretability
+
+- year: 2026
+  authors: "Ahmed, Md Shamim; Galke Poech, Lukas; Röttger, Richard"
+  title: "Observed, Curated, Reused: Observation Bias in Clinical AI Evaluation"
+  venue: "ML4H 2026"
+  link: "https://arxiv.org/abs/2611.27301"
+  note: "arXiv"
+  tags:
+    - Evaluation
+    - Data
+
+- year: 2026
   authors: "Pirchert, Annemette Brok; Nielsen, Jacob; From, Mogens Henrik; Poech, Lukas Galke; Schneider-Kamp, Peter"
   title: "FlexMoRE: A Flexible Mixture of Rank-heterogeneous Experts for Efficient Federatedly-trained Large Language Models"
   venue: "arXiv preprint"
@@ -11,9 +112,9 @@
 - year: 2026
   authors: "Beltoft, Stine Lyngso; Brach, William; Torrielli, Federico; Nielsen, Jacob; Pirchert, Annemette Brok; Tonini, Filippo; Schneider-Kamp, Peter; Poech, Lukas Galke"
   title: "Emergent Languages in Populations of Language Model Agents: From Token Efficiency to Oversight Evasion"
-  venue: "arXiv preprint"
-  link: "https://arxiv.org/abs/2605.31170"
-  note: "arXiv"
+  venue: "AIES 2026"
+  link: "https://ojs.aaai.org/index.php/AIES/article/view/43266"
+  note: "AAAI"
   tags:
     - AI Safety
     - Agents
@@ -70,8 +171,8 @@
     - Reasoning
 
 - year: 2026
-  authors: "Schneider-Kamp, Peter; Nielsen, Jacob; Barmina, Gianluca; Enevoldsen, Kenneth; Galke Poech, Lukas"
-  title: "DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data"
+  authors: "Schneider-Kamp, Peter; Nielsen, Jacob; Barmina, Gianluca; Namazifard, Danial; Pirchert, Annemette Brok; Enevoldsen, Kenneth; Galke Poech, Lukas"
+  title: "Mimir: A Sub-2B Hierarchical Reasoning Model Trained on Permissible Data Punches Above Its Weight Class"
   venue: "Technical report"
   link: "https://arxiv.org/abs/2608.13517"
   note: "arXiv"
@@ -93,9 +194,9 @@
 - year: 2026
   authors: "Tonini, Filippo; Torrielli, Federico; Lautrup, Anton Danholt; Schneider-Kamp, Peter; Çelikok, Mustafa Mert; Galke Poech, Lukas"
   title: "The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
-  venue: "AITC 2026"
-  link: "https://arxiv.org/abs/2606.10747"
-  note: "arXiv"
+  venue: "AI Transparency Journal, Vol. 1, No. 1"
+  link: "https://aitj.org/index.php/journal/article/view/15"
+  note: "AITJ"
   tags:
     - AI Safety
     - Agents
@@ -143,9 +244,9 @@
 - year: 2025
   authors: "Mellgren, Niklas; Schneider-Kamp, Peter; Poech, Lukas Galke"
   title: "Training Language Models to Use Prolog as a Tool"
-  venue: "arXiv preprint"
-  link: "https://arxiv.org/abs/2512.07407"
-  note: "arXiv"
+  venue: "Findings of ACL 2026"
+  link: "https://aclanthology.org/2026.findings-acl.1644/"
+  note: "ACL Anthology"
   tags:
     - Tool Use
     - Reasoning
@@ -182,7 +283,7 @@
 - year: 2025
   authors: "Beltoft, Stine; Galke, Lukas"
   title: "Not Everything That Counts Can Be Counted: A Case for Safe Qualitative AI"
-  venue: "arXiv preprint"
+  venue: "FAIEMA 2025"
   link: "https://arxiv.org/abs/2511.09325"
   note: "arXiv"
   tags:
