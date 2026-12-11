@@ -1,7 +1,24 @@
+- year: 2027
+  authors: "Brach, William; Šléher, Richard; Vančo, Martin; Vyšný, Andrej; Galke Poech, Lukas"
+  title: "When Redaction Fails to Erase: PII Removal Does Not Prevent LLM Attribute Reconstruction Attacks"
+  venue: "IASEAI 2027"
+  tags:
+    - Safety & Alignment
+    - Data & Privacy
+
+- year: 2026
+  authors: "Beltoft, Stine Lyngsø; Vistrup, Jonas; Schneider-Kamp, Peter; Galke Poech, Lukas"
+  title: "Living Constitutions: Participatory Alignment for Sovereign Foundation Models"
+  venue: "IASEAI 2027"
+  link: "https://arxiv.org/abs/2611.13402"
+  note: "arXiv"
+  tags:
+    - Safety & Alignment
+
 - year: 2026
   authors: "Blasi Núñez, Andrea; Barmina, Gianluca; Torrielli, Federico; Savarimuthu, Thiusius Rajeeth; Schneider-Kamp, Peter; Galke Poech, Lukas"
   title: "Verbalizing Activation Differences with Natural Language Autoencoders"
-  venue: "arXiv preprint"
+  venue: "IASEAI 2027"
   link: "https://arxiv.org/abs/2610.30934"
   note: "arXiv"
   tags:

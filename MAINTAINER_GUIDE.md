@@ -109,7 +109,7 @@ Edit `_data/publications.yml` and append an entry:
     - Topic B
 ```
 
-Publications are listed automatically on `/publications/`. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Use one to three tags from the shared set below, and add a new tag only for an area that none of them covers:
+Publications are listed automatically on `/publications/`. If a paper has no public version yet, leave out `link`: the card is then shown without a "Read paper" link. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Use one to three tags from the shared set below, and add a new tag only for an area that none of them covers:
 
 - Agents
 - Applied NLP

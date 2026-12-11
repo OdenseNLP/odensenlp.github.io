@@ -39,7 +39,7 @@ wide: true
   <div class="publication-grid" aria-label="Publication list">
   {% for pub in publications %}
     <article class="publication-card" data-publication data-tags="{% if pub.tags %}{{ pub.tags | join: '|' | downcase | escape }}{% endif %}">
-      <a class="publication-card-link" href="{{ pub.link }}" target="_blank" rel="noopener">
+      {% if pub.link %}<a class="publication-card-link" href="{{ pub.link }}" target="_blank" rel="noopener">{% else %}<div class="publication-card-link">{% endif %}
         <div class="publication-card-data">
           <div class="publication-card-data-header">
             <span class="publication-year">{{ pub.year }}</span>
@@ -57,9 +57,9 @@ wide: true
         <div class="publication-card-body">
           <h3>{{ pub.title }}</h3>
           <p class="publication-authors">{{ pub.authors }}</p>
-          <span class="publication-read">Read paper <span aria-hidden="true">↗</span></span>
+          {% if pub.link %}<span class="publication-read">Read paper <span aria-hidden="true">↗</span></span>{% endif %}
         </div>
-      </a>
+      {% if pub.link %}</a>{% else %}</div>{% endif %}
     </article>
   {% endfor %}
   </div>
