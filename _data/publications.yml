@@ -116,6 +116,85 @@
     - Applied NLP
 
 - year: 2026
+  authors: "Tonini, Filippo; Torrielli, Federico; Lautrup, Anton Danholt; Schneider-Kamp, Peter; Çelikok, Mustafa Mert; Galke Poech, Lukas"
+  title: "The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
+  venue: "AI Transparency Journal, Vol. 1, No. 1"
+  link: "https://aitj.org/index.php/journal/article/view/15"
+  note: "AITJ"
+  tags:
+    - Agents
+    - Safety & Alignment
+    - Evaluation & Benchmarks
+
+- year: 2026
+  authors: "Beltoft, Stine Lyngsø; Nielsen, Jacob; Askegaard, Søren; Schneider-Kamp, Anna"
+  title: "Drawing out What They Struggle to say: AI-Augmented Analysis of Projective Techniques in Qualitative Health Research"
+  venue: "International Journal of Qualitative Methods"
+  link: "https://journals.sagepub.com/doi/full/10.1177/16094069261417903"
+  note: "SAGE"
+  tags:
+    - Applied NLP
+
+- year: 2026
+  authors: "Brach, William; Bedej, Tomas; Nielsen, Jacob; Pichna, Jacob; Bedej, Juraj; Saarensilta, Eemeli; Dupouy, Julie; Barmina, Gianluca; Blasi Núñez, Andrea; Schneider-Kamp, Peter; Košťál, Kristian; Ries, Michal; Galke Poech, Lukas"
+  title: "SommBench: Assessing Sommelier Expertise of Language Models"
+  venue: "LREC 2026"
+  link: "https://aclanthology.org/2026.lrec-1.33/"
+  note: "ACL Anthology"
+  tags:
+    - Evaluation & Benchmarks
+    - Reasoning & Code
+
+- year: 2026
+  authors: "Schneider-Kamp, Peter; Nielsen, Jacob; Barmina, Gianluca; Namazifard, Danial; Pirchert, Annemette Brok; Enevoldsen, Kenneth; Galke Poech, Lukas"
+  title: "Mimir: A Sub-2B Hierarchical Reasoning Model Trained on Permissible Data Punches Above Its Weight Class"
+  venue: "Technical report"
+  link: "https://arxiv.org/abs/2608.13517"
+  note: "arXiv"
+  tags:
+    - Multilingual & Danish NLP
+    - Efficient ML
+    - Reasoning & Code
+
+- year: 2026
+  authors: "Enevoldsen, Kenneth; Jensen, Kristian Nørgaard; Kostkan, Jan; Szabó, Balázs; Kardos, Márton; Vad, Kirsten; Heinsen, Johan; Blasi Núñez, Andrea; Barmina, Gianluca; Nielsen, Jacob; Larsen, Rasmus; van der Goot, Rob; Vahlstrup, Peter; Dalum, Per Møldrup; Elliott, Desmond; Galke Poech, Lukas; Schneider-Kamp, Peter; Nielbo, Kristoffer"
+  title: "Dynaword: From One-shot to Continuously Developed Datasets"
+  venue: "LREC 2026"
+  link: "https://aclanthology.org/2026.lrec-1.301/"
+  note: "ACL Anthology"
+  tags:
+    - Multilingual & Danish NLP
+    - Data & Privacy
+
+- year: 2026
+  authors: "Lautrup, Anton Danholt; Rajabinasab, Muhammad; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
+  title: "Disjoint Generation of Synthetic Data"
+  venue: "Transactions on Machine Learning Research"
+  link: "https://openreview.net/forum?id=LSzXkAWBKI"
+  note: "TMLR"
+  tags:
+    - Data & Privacy
+
+- year: 2026
+  authors: "Barmina, Gianluca; Torrielli, Federico; Harms, Sven; Nielsen, Jacob; Mächtle, Felix; Beltoft, Stine Lyngsø; Schneider-Kamp, Peter; Eisenbarth, Thomas; Poech, Lukas Galke; Lauscher, Anne"
+  title: "PsychoSafe: Eliciting Psychologically-Informed Refusals in Large Language Models"
+  venue: "arXiv preprint"
+  link: "https://arxiv.org/abs/2606.09697"
+  note: "arXiv"
+  tags:
+    - Safety & Alignment
+    - Training & Adaptation
+
+- year: 2026
+  authors: "Barmina, Gianluca; Pirchert, Annemette Broch; Blasi Núñez, Andrea; Poech, Lukas Galke; Schneider-Kamp, Peter"
+  title: "BrainSurgery: Reproducible and Reliable Declarative Weight Manipulations for Model Editing and Upcycling"
+  venue: "arXiv preprint"
+  link: "https://arxiv.org/abs/2606.09707"
+  note: "arXiv"
+  tags:
+    - Training & Adaptation
+
+- year: 2026
   authors: "Pirchert, Annemette Brok; Nielsen, Jacob; From, Mogens Henrik; Poech, Lukas Galke; Schneider-Kamp, Peter"
   title: "FlexMoRE: A Flexible Mixture of Rank-heterogeneous Experts for Efficient Federatedly-trained Large Language Models"
   venue: "arXiv preprint"
@@ -167,61 +246,10 @@
     - Evaluation & Benchmarks
 
 - year: 2026
-  authors: "Beltoft, Stine Lyngsø; Nielsen, Jacob; Askegaard, Søren; Schneider-Kamp, Anna"
-  title: "Drawing out What They Struggle to say: AI-Augmented Analysis of Projective Techniques in Qualitative Health Research"
-  venue: "International Journal of Qualitative Methods"
-  link: "https://journals.sagepub.com/doi/full/10.1177/16094069261417903"
-  note: "SAGE"
-  tags:
-    - Applied NLP
-
-- year: 2026
-  authors: "Brach, William; Bedej, Tomas; Nielsen, Jacob; Pichna, Jacob; Bedej, Juraj; Saarensilta, Eemeli; Dupouy, Julie; Barmina, Gianluca; Blasi Núñez, Andrea; Schneider-Kamp, Peter; Košťál, Kristian; Ries, Michal; Galke Poech, Lukas"
-  title: "SommBench: Assessing Sommelier Expertise of Language Models"
-  venue: "LREC 2026"
-  link: "https://aclanthology.org/2026.lrec-1.33/"
-  note: "ACL Anthology"
-  tags:
-    - Evaluation & Benchmarks
-    - Reasoning & Code
-
-- year: 2026
-  authors: "Schneider-Kamp, Peter; Nielsen, Jacob; Barmina, Gianluca; Namazifard, Danial; Pirchert, Annemette Brok; Enevoldsen, Kenneth; Galke Poech, Lukas"
-  title: "Mimir: A Sub-2B Hierarchical Reasoning Model Trained on Permissible Data Punches Above Its Weight Class"
-  venue: "Technical report"
-  link: "https://arxiv.org/abs/2608.13517"
-  note: "arXiv"
-  tags:
-    - Multilingual & Danish NLP
-    - Efficient ML
-    - Reasoning & Code
-
-- year: 2026
-  authors: "Enevoldsen, Kenneth; Jensen, Kristian Nørgaard; Kostkan, Jan; Szabó, Balázs; Kardos, Márton; Vad, Kirsten; Heinsen, Johan; Blasi Núñez, Andrea; Barmina, Gianluca; Nielsen, Jacob; Larsen, Rasmus; van der Goot, Rob; Vahlstrup, Peter; Dalum, Per Møldrup; Elliott, Desmond; Galke Poech, Lukas; Schneider-Kamp, Peter; Nielbo, Kristoffer"
-  title: "Dynaword: From One-shot to Continuously Developed Datasets"
-  venue: "LREC 2026"
-  link: "https://aclanthology.org/2026.lrec-1.301/"
-  note: "ACL Anthology"
-  tags:
-    - Multilingual & Danish NLP
-    - Data & Privacy
-
-- year: 2026
-  authors: "Tonini, Filippo; Torrielli, Federico; Lautrup, Anton Danholt; Schneider-Kamp, Peter; Çelikok, Mustafa Mert; Galke Poech, Lukas"
-  title: "The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
-  venue: "AI Transparency Journal, Vol. 1, No. 1"
-  link: "https://aitj.org/index.php/journal/article/view/15"
-  note: "AITJ"
-  tags:
-    - Agents
-    - Safety & Alignment
-    - Evaluation & Benchmarks
-
-- year: 2025
-  authors: "Barmina, Gianluca; Norman, Nathalie Carmen Hau; Schneider-Kamp, Peter; Poech, Lukas Galke"
-  title: "DaLA: Danish Linguistic Acceptability Evaluation Guided by Real World Errors"
-  venue: "LREC 2026"
-  link: "https://arxiv.org/abs/2512.04799"
+  authors: "Nielsen, Jacob; Beltoft, Stine L.; Schneider-Kamp, Peter; Poech, Lukas Galke"
+  title: "SDUs DAISY: A Benchmark for Danish Culture"
+  venue: "arXiv preprint"
+  link: "https://arxiv.org/pdf/2601.19930"
   note: "arXiv"
   tags:
     - Multilingual & Danish NLP
@@ -235,6 +263,26 @@
   note: "arXiv"
   tags:
     - Safety & Alignment
+    - Evaluation & Benchmarks
+
+- year: 2025
+  authors: "Lautrup, Anton Danholt"
+  title: "Generation and Evaluation of Realistic Tabular Synthetic Data"
+  venue: "Ph.D. dissertation, University of Southern Denmark"
+  link: "https://portal.findresearcher.sdu.dk/en/publications/generation-and-evaluation-of-realistic-tabular-synthetic-data/"
+  note: "SDU Research Portal"
+  tags:
+    - Data & Privacy
+    - Evaluation & Benchmarks
+
+- year: 2025
+  authors: "Lautrup, Anton D.; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
+  title: "Syntheval: a framework for detailed utility and privacy evaluation of tabular synthetic data"
+  venue: "Data Mining and Knowledge Discovery"
+  link: "https://link.springer.com/article/10.1007/s10618-024-01081-4"
+  note: "Springer"
+  tags:
+    - Data & Privacy
     - Evaluation & Benchmarks
 
 - year: 2025
@@ -265,15 +313,6 @@
   tags:
     - Reasoning & Code
     - Training & Adaptation
-
-- year: 2025
-  authors: "From, Mogens Henrik; Nielsen, Jacob; Poech, Lukas Galke; Schneider-Kamp, Peter"
-  title: "DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes"
-  venue: "AAAI 2026"
-  link: "https://ojs.aaai.org/index.php/AAAI/article/view/39256"
-  note: "AAAI"
-  tags:
-    - Efficient ML
 
 - year: 2025
   authors: "Namazifard, Danial; Poech, Lukas Galke"
@@ -314,63 +353,24 @@
     - Data & Privacy
     - Efficient ML
 
-- year: 2026
-  authors: "Nielsen, Jacob; Beltoft, Stine L.; Schneider-Kamp, Peter; Poech, Lukas Galke"
-  title: "SDUs DAISY: A Benchmark for Danish Culture"
-  venue: "arXiv preprint"
-  link: "https://arxiv.org/pdf/2601.19930"
+- year: 2025
+  authors: "Barmina, Gianluca; Norman, Nathalie Carmen Hau; Schneider-Kamp, Peter; Poech, Lukas Galke"
+  title: "DaLA: Danish Linguistic Acceptability Evaluation Guided by Real World Errors"
+  venue: "LREC 2026"
+  link: "https://arxiv.org/abs/2512.04799"
   note: "arXiv"
   tags:
     - Multilingual & Danish NLP
     - Evaluation & Benchmarks
 
-- year: 2026
-  authors: "Barmina, Gianluca; Torrielli, Federico; Harms, Sven; Nielsen, Jacob; Mächtle, Felix; Beltoft, Stine Lyngsø; Schneider-Kamp, Peter; Eisenbarth, Thomas; Poech, Lukas Galke; Lauscher, Anne"
-  title: "PsychoSafe: Eliciting Psychologically-Informed Refusals in Large Language Models"
-  venue: "arXiv preprint"
-  link: "https://arxiv.org/abs/2606.09697"
-  note: "arXiv"
-  tags:
-    - Safety & Alignment
-    - Training & Adaptation
-
-- year: 2026
-  authors: "Barmina, Gianluca; Pirchert, Annemette Broch; Blasi Núñez, Andrea; Poech, Lukas Galke; Schneider-Kamp, Peter"
-  title: "BrainSurgery: Reproducible and Reliable Declarative Weight Manipulations for Model Editing and Upcycling"
-  venue: "arXiv preprint"
-  link: "https://arxiv.org/abs/2606.09707"
-  note: "arXiv"
-  tags:
-    - Training & Adaptation
-
-- year: 2026
-  authors: "Lautrup, Anton Danholt; Rajabinasab, Muhammad; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
-  title: "Disjoint Generation of Synthetic Data"
-  venue: "Transactions on Machine Learning Research"
-  link: "https://openreview.net/forum?id=LSzXkAWBKI"
-  note: "TMLR"
-  tags:
-    - Data & Privacy
-
 - year: 2025
-  authors: "Lautrup, Anton Danholt"
-  title: "Generation and Evaluation of Realistic Tabular Synthetic Data"
-  venue: "Ph.D. dissertation, University of Southern Denmark"
-  link: "https://portal.findresearcher.sdu.dk/en/publications/generation-and-evaluation-of-realistic-tabular-synthetic-data/"
-  note: "SDU Research Portal"
+  authors: "From, Mogens Henrik; Nielsen, Jacob; Poech, Lukas Galke; Schneider-Kamp, Peter"
+  title: "DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes"
+  venue: "AAAI 2026"
+  link: "https://ojs.aaai.org/index.php/AAAI/article/view/39256"
+  note: "AAAI"
   tags:
-    - Data & Privacy
-    - Evaluation & Benchmarks
-
-- year: 2025
-  authors: "Lautrup, Anton D.; Hyrup, Tobias; Zimek, Arthur; Schneider-Kamp, Peter"
-  title: "Syntheval: a framework for detailed utility and privacy evaluation of tabular synthetic data"
-  venue: "Data Mining and Knowledge Discovery"
-  link: "https://link.springer.com/article/10.1007/s10618-024-01081-4"
-  note: "Springer"
-  tags:
-    - Data & Privacy
-    - Evaluation & Benchmarks
+    - Efficient ML
 
 - year: 2024
   authors: "Galke, Lukas; Raviv, Limor"

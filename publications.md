@@ -6,7 +6,9 @@ container: wide
 wide: true
 ---
 
-{% assign publications = site.data.publications | sort: "year" | reverse %}
+{% comment %}Newest year first; within a year, papers keep their order in _data/publications.yml (group_by preserves it).{% endcomment %}
+{% assign publications = site.data.publications %}
+{% assign publication_years = publications | group_by: "year" | sort: "name" | reverse %}
 {% assign publication_tags = "" | split: "" %}
 {% for pub in publications %}
   {% if pub.tags %}
@@ -37,7 +39,8 @@ wide: true
   </div>
 
   <div class="publication-grid" aria-label="Publication list">
-  {% for pub in publications %}
+  {% for publication_year in publication_years %}
+  {% for pub in publication_year.items %}
     <article class="publication-card" data-publication data-tags="{% if pub.tags %}{{ pub.tags | join: '|' | downcase | escape }}{% endif %}">
       {% if pub.link %}<a class="publication-card-link" href="{{ pub.link }}" target="_blank" rel="noopener">{% else %}<div class="publication-card-link">{% endif %}
         <div class="publication-card-data">
@@ -61,6 +64,7 @@ wide: true
         </div>
       {% if pub.link %}</a>{% else %}</div>{% endif %}
     </article>
+  {% endfor %}
   {% endfor %}
   </div>
   <p class="publication-empty" data-publication-empty hidden>No papers match all selected tags.</p>

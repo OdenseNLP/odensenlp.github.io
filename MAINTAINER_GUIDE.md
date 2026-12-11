@@ -95,7 +95,7 @@ Tips:
 
 ## 4. Add a publication
 
-Edit `_data/publications.yml` and append an entry:
+Edit `_data/publications.yml` and add an entry at the top of the file:
 
 ```yaml
 - year: 2026
@@ -109,7 +109,7 @@ Edit `_data/publications.yml` and append an entry:
     - Topic B
 ```
 
-Publications are listed automatically on `/publications/`. If a paper has no public version yet, leave out `link`: the card is then shown without a "Read paper" link. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Use one to three tags from the shared set below, and add a new tag only for an area that none of them covers:
+Publications are listed automatically on `/publications/`, newest year first. Papers from the same year appear in the order they are written in the file, so adding new entries at the top shows the most recently added paper first. If a paper has no public version yet, leave out `link`: the card is then shown without a "Read paper" link. Tags are optional; every tag used in the publication data automatically becomes a filter on the page. Use one to three tags from the shared set below, and add a new tag only for an area that none of them covers:
 
 - Agents
 - Applied NLP
